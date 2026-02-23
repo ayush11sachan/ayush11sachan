@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Ayush Sachan  <br>🎓 An MCA student passionate about Full Stack Development(MERN)  <br>💻 I work with ReactJS, JavaScript, HTML, CSS, and REST APIs. I enjoy building responsive, user-friendly interfaces.  <br>🚀 Currently mastering advanced JavaScript concepts and Backend  Concepts<br>📂 Building mini-projects and enhancing my portfolio with interactive features  <br>🤝 Open to internships and collaboration opportunities  <br>✨ I enjoy creating user-friendly interfaces and sharing knowledge with the dev community<br>
+👋 Hi, I’m Ayush Sachan  <br>🎓 A MCA student passionate about Full Stack Development (MERN)  <br>💻 I work with ReactJS, JavaScript, HTML, CSS, and REST APIs. I enjoy building responsive, user-friendly UI.  <br>🚀 Currently mastering advanced JavaScript concepts and Backend  Concepts<br>📂 Building mini-projects and enhancing my portfolio with interactive features  <br>🤝 Open to internships and collaboration opportunities  <br>✨ I enjoy creating user-friendly interfaces and sharing knowledge with the dev community<br>
 
 
 ## 🌐 Socials:
